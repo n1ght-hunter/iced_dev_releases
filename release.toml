@@ -1,0 +1,9 @@
+iced_repository = "https://github.com/iced-rs/iced.git"
+iced_revision = "62c9d07cf92f7b92a215377d9990ab783778625e"
+package_prefix = "unofficial_"
+default_prerelease = "main.1"
+package_name_prefixes = ["iced"]
+skip_publish_false = true
+repository_url = "https://github.com/iced-rs/iced"
+homepage_url = "https://github.com/iced-rs/iced"
+readme_prepend_path = "readme-prepend.md"
